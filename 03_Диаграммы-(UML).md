@@ -1,1 +1,1 @@
-UML диаграмма
+![](https://i.yapx.ru/ZJ9oN.jpg)
