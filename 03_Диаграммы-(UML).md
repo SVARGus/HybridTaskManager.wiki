@@ -1,1 +1,1 @@
-![диаграмма](images/UML_diogramma.jpg)
+![](images/UML_diogramma.jpg)
