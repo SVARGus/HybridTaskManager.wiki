@@ -1,1 +1,1 @@
-.
+https://i.yapx.ru/ZJ9oN.jpg
